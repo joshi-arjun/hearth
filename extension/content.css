@@ -1,0 +1,105 @@
+/* Hearth styles injected into YouTube. Everything is prefixed with hearth- to avoid clashes. */
+
+[data-hearth-action="hide"] { display: none !important; }
+
+[data-hearth-action="dim"] { opacity: .16; filter: grayscale(1); transition: opacity .15s ease; }
+[data-hearth-action="dim"]:hover { opacity: .75; filter: none; }
+
+[data-hearth-action="blur"] { position: relative !important; }
+[data-hearth-action="blur"] > :not(.hearth-cover) { filter: blur(16px) grayscale(.7); opacity: .45; pointer-events: none; user-select: none; }
+
+.hearth-cover {
+  position: absolute; inset: 0; z-index: 5;
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px;
+  padding: 12px; text-align: center; border-radius: 12px;
+  font: 500 13px/1.35 Roboto, Arial, sans-serif; color: #f5f0e8;
+  background: rgba(28, 25, 23, .55);
+}
+.hearth-cover__msg { max-width: 260px; }
+
+.hearth-anchor { position: relative; }
+
+.hearth-badge {
+  position: absolute; top: 6px; left: 6px; z-index: 3;
+  padding: 4px 8px; border-radius: 999px;
+  font: 700 11px/1 Roboto, Arial, sans-serif; letter-spacing: .02em; color: #fff;
+  box-shadow: 0 1px 2px rgba(0,0,0,.35); pointer-events: auto; cursor: default;
+}
+.hearth-badge--human { background: #1f7a4d; }
+.hearth-badge--ai { background: #b42318; }
+.hearth-badge--suspect { background: #8a5a00; }
+
+.hearth-flag {
+  position: absolute; left: 6px; bottom: 10px; z-index: 4;
+  padding: 5px 9px; border: 0; border-radius: 999px; cursor: pointer;
+  font: 600 11px/1 Roboto, Arial, sans-serif; color: #fff; background: rgba(15, 15, 15, .82);
+  opacity: 0; transform: translateY(2px); transition: opacity .12s ease, transform .12s ease, background .12s ease;
+}
+.hearth-anchor:hover > .hearth-flag, .hearth-flag:focus-visible { opacity: 1; transform: none; }
+.hearth-flag:hover { background: #b42318; }
+
+.hearth-btn {
+  border: 0; border-radius: 999px; padding: 7px 13px; cursor: pointer;
+  font: 600 12.5px/1 Roboto, Arial, sans-serif; color: #fff; background: #e4572e;
+}
+.hearth-btn:hover { background: #c8471f; }
+.hearth-btn--ghost { color: inherit; background: rgba(127,127,127,.16); }
+.hearth-btn--ghost:hover { background: rgba(127,127,127,.28); }
+
+/* Watch page chip */
+.hearth-chip {
+  display: inline-flex; align-items: center; gap: 6px; flex-wrap: wrap;
+  margin: 8px 0 0 12px; font: 500 12px/1 Roboto, Arial, sans-serif; color: var(--yt-spec-text-primary, #0f0f0f);
+}
+.hearth-chip__brand { font-weight: 700; color: #e4572e; margin-right: 2px; }
+.hearth-pill { padding: 6px 10px; border-radius: 999px; font-weight: 700; color: #fff; }
+.hearth-pill--human { background: #1f7a4d; }
+.hearth-pill--ai { background: #b42318; }
+.hearth-pill--suspect { background: #8a5a00; font-weight: 600; }
+
+/* Warning shown over a flagged video */
+.hearth-interstitial {
+  position: absolute; inset: 0; z-index: 2147483000;
+  display: flex; align-items: center; justify-content: center;
+  background: rgba(20, 17, 15, .94); color: #f5f0e8;
+}
+.hearth-interstitial__card { max-width: 440px; padding: 24px; text-align: center; font-family: Roboto, Arial, sans-serif; }
+.hearth-interstitial__kicker { font: 700 12px/1 Roboto, Arial, sans-serif; letter-spacing: .12em; text-transform: uppercase; color: #ff8a5c; }
+.hearth-interstitial__title { margin-top: 12px; font: 600 20px/1.3 Roboto, Arial, sans-serif; }
+.hearth-interstitial__why { margin-top: 8px; font: 400 14px/1.4 Roboto, Arial, sans-serif; opacity: .75; }
+.hearth-interstitial__actions { margin-top: 18px; display: flex; gap: 8px; justify-content: center; flex-wrap: wrap; color: #f5f0e8; }
+
+/* Toast + subscriptions panel */
+.hearth-toast {
+  position: fixed; left: 24px; bottom: 24px; z-index: 2147483000;
+  display: flex; align-items: center; gap: 14px; max-width: 460px;
+  padding: 12px 14px 12px 16px; border-radius: 12px;
+  font: 500 14px/1.35 Roboto, Arial, sans-serif; color: #f5f0e8; background: #1c1917;
+  box-shadow: 0 8px 28px rgba(0,0,0,.35);
+  opacity: 0; transform: translateY(12px); pointer-events: none; transition: opacity .18s ease, transform .18s ease;
+}
+.hearth-toast--show { opacity: 1; transform: none; pointer-events: auto; }
+
+.hearth-panel {
+  position: fixed; right: 24px; bottom: 24px; z-index: 2147483000; width: 340px;
+  padding: 16px; border-radius: 14px; font-family: Roboto, Arial, sans-serif;
+  color: #1c1917; background: #fff8f0; border: 1px solid #f0dcc8; box-shadow: 0 10px 32px rgba(0,0,0,.22);
+}
+.hearth-panel__title { font: 700 15px/1.3 Roboto, Arial, sans-serif; }
+.hearth-panel__body { margin-top: 6px; font: 400 13.5px/1.45 Roboto, Arial, sans-serif; color: #57534e; }
+.hearth-panel__actions { margin-top: 12px; display: flex; gap: 8px; }
+html[dark] .hearth-panel { color: #f5f0e8; background: #26211e; border-color: #3a322c; }
+html[dark] .hearth-panel__body { color: #c9bfb4; }
+
+/* Optional: remove Shorts everywhere */
+html[data-hearth-noshorts] :is(
+  ytd-reel-shelf-renderer,
+  ytd-rich-shelf-renderer[is-shorts],
+  ytd-rich-section-renderer:has(ytd-rich-shelf-renderer[is-shorts]),
+  grid-shelf-view-model:has(ytm-shorts-lockup-view-model, ytm-shorts-lockup-view-model-v2),
+  ytd-rich-item-renderer:has(a[href^="/shorts/"]),
+  ytd-video-renderer:has(a[href^="/shorts/"]),
+  ytd-guide-entry-renderer:has(a[title="Shorts"]),
+  ytd-mini-guide-entry-renderer[aria-label="Shorts"],
+  yt-chip-cloud-chip-renderer:has(a[href*="/shorts"])
+) { display: none !important; }

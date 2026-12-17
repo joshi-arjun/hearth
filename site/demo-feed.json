@@ -1,0 +1,557 @@
+{
+ "generatedAt": "2026-12-17T19:00:12.541Z",
+ "sample": true,
+ "creators": [
+  {
+   "channelId": "UCdemo000000000000000000",
+   "handle": null,
+   "name": "Marta Builds Boats",
+   "tier": "verified",
+   "categories": [
+    "diy"
+   ],
+   "url": "#demo",
+   "latestAt": "2026-12-17T17:00:12.541Z"
+  },
+  {
+   "channelId": "UCdemo000000000000000001",
+   "handle": null,
+   "name": "Ines on Cello",
+   "tier": "verified",
+   "categories": [
+    "music"
+   ],
+   "url": "#demo",
+   "latestAt": "2026-12-17T14:00:12.541Z"
+  },
+  {
+   "channelId": "UCdemo000000000000000002",
+   "handle": null,
+   "name": "Chalk Talk Physics",
+   "tier": "verified",
+   "categories": [
+    "science",
+    "education"
+   ],
+   "url": "#demo",
+   "latestAt": "2026-12-17T03:00:12.541Z"
+  },
+  {
+   "channelId": "UCdemo000000000000000003",
+   "handle": null,
+   "name": "Hollow Oak Woodcraft",
+   "tier": "verified",
+   "categories": [
+    "diy",
+    "art"
+   ],
+   "url": "#demo",
+   "latestAt": "2026-12-17T11:30:12.541Z"
+  },
+  {
+   "channelId": "UCdemo000000000000000004",
+   "handle": null,
+   "name": "Night Sky with Theo",
+   "tier": "verified",
+   "categories": [
+    "science",
+    "nature"
+   ],
+   "url": "#demo",
+   "latestAt": "2026-12-17T09:00:12.541Z"
+  },
+  {
+   "channelId": "UCdemo000000000000000005",
+   "handle": null,
+   "name": "The Unhurried Kitchen",
+   "tier": "verified",
+   "categories": [
+    "food"
+   ],
+   "url": "#demo",
+   "latestAt": "2026-12-17T16:30:12.541Z"
+  },
+  {
+   "channelId": "UCdemo000000000000000006",
+   "handle": null,
+   "name": "Okafor Runs",
+   "tier": "verified",
+   "categories": [
+    "sports",
+    "vlog"
+   ],
+   "url": "#demo",
+   "latestAt": "2026-12-15T23:00:12.541Z"
+  },
+  {
+   "channelId": "UCdemo000000000000000007",
+   "handle": null,
+   "name": "Field Notes Birding",
+   "tier": "verified",
+   "categories": [
+    "nature"
+   ],
+   "url": "#demo",
+   "latestAt": "2026-12-15T16:00:12.541Z"
+  },
+  {
+   "channelId": "UCdemo000000000000000008",
+   "handle": null,
+   "name": "Paper Lantern Animation",
+   "tier": "verified",
+   "categories": [
+    "art",
+    "film"
+   ],
+   "url": "#demo",
+   "latestAt": "2026-12-15T09:00:12.541Z"
+  },
+  {
+   "channelId": "UCdemo000000000000000009",
+   "handle": null,
+   "name": "Rust and Revival",
+   "tier": "verified",
+   "categories": [
+    "diy",
+    "tech"
+   ],
+   "url": "#demo",
+   "latestAt": "2026-12-15T02:00:12.541Z"
+  },
+  {
+   "channelId": "UCdemo000000000000000010",
+   "handle": null,
+   "name": "History on Foot",
+   "tier": "verified",
+   "categories": [
+    "history",
+    "travel"
+   ],
+   "url": "#demo",
+   "latestAt": "2026-12-14T19:00:12.541Z"
+  },
+  {
+   "channelId": "UCdemo000000000000000011",
+   "handle": null,
+   "name": "Kazu Draws Daily",
+   "tier": "verified",
+   "categories": [
+    "art"
+   ],
+   "url": "#demo",
+   "latestAt": "2026-12-14T12:00:12.541Z"
+  }
+ ],
+ "videos": [
+  {
+   "id": "demo0000001",
+   "channelId": "UCdemo000000000000000000",
+   "title": "Planking the hull, one board a day",
+   "published": "2026-12-17T17:00:12.541Z",
+   "thumb": null,
+   "views": 21395,
+   "short": false,
+   "description": "Sample description. On the live site this is the creator's own text."
+  },
+  {
+   "id": "demo0000038",
+   "channelId": "UCdemo000000000000000005",
+   "title": "One-minute bread scoring",
+   "published": "2026-12-17T16:30:12.541Z",
+   "thumb": null,
+   "views": 4000,
+   "short": true,
+   "description": ""
+  },
+  {
+   "id": "demo0000039",
+   "channelId": "UCdemo000000000000000001",
+   "title": "Quick bow-hold tip",
+   "published": "2026-12-17T14:00:12.541Z",
+   "thumb": null,
+   "views": 6311,
+   "short": true,
+   "description": ""
+  },
+  {
+   "id": "demo0000040",
+   "channelId": "UCdemo000000000000000003",
+   "title": "This chisel trick saved me hours",
+   "published": "2026-12-17T11:30:12.541Z",
+   "thumb": null,
+   "views": 8622,
+   "short": true,
+   "description": ""
+  },
+  {
+   "id": "demo0000005",
+   "channelId": "UCdemo000000000000000001",
+   "title": "Bach Suite No. 1, played badly then better",
+   "published": "2026-12-17T10:00:12.541Z",
+   "thumb": null,
+   "views": 28260,
+   "short": false,
+   "description": "Sample description. On the live site this is the creator's own text."
+  },
+  {
+   "id": "demo0000041",
+   "channelId": "UCdemo000000000000000004",
+   "title": "Saturn in 30 seconds",
+   "published": "2026-12-17T09:00:12.541Z",
+   "thumb": null,
+   "views": 10933,
+   "short": true,
+   "description": ""
+  },
+  {
+   "id": "demo0000008",
+   "channelId": "UCdemo000000000000000002",
+   "title": "Why the sky is not purple, drawn on a chalkboard",
+   "published": "2026-12-17T03:00:12.541Z",
+   "thumb": null,
+   "views": 35125,
+   "short": false,
+   "description": "Sample description. On the live site this is the creator's own text."
+  },
+  {
+   "id": "demo0000011",
+   "channelId": "UCdemo000000000000000003",
+   "title": "Carving a spoon from a fallen branch",
+   "published": "2026-12-16T20:00:12.541Z",
+   "thumb": null,
+   "views": 41990,
+   "short": false,
+   "description": "Sample description. On the live site this is the creator's own text."
+  },
+  {
+   "id": "demo0000014",
+   "channelId": "UCdemo000000000000000004",
+   "title": "I waited 6 hours for this meteor",
+   "published": "2026-12-16T13:00:12.541Z",
+   "thumb": null,
+   "views": 48855,
+   "short": false,
+   "description": "Sample description. On the live site this is the creator's own text."
+  },
+  {
+   "id": "demo0000017",
+   "channelId": "UCdemo000000000000000005",
+   "title": "Sourdough, day 1 to day 14",
+   "published": "2026-12-16T06:00:12.541Z",
+   "thumb": null,
+   "views": 55720,
+   "short": false,
+   "description": "Sample description. On the live site this is the creator's own text."
+  },
+  {
+   "id": "demo0000020",
+   "channelId": "UCdemo000000000000000006",
+   "title": "My first marathon, every mile",
+   "published": "2026-12-15T23:00:12.541Z",
+   "thumb": null,
+   "views": 62585,
+   "short": false,
+   "description": "Sample description. On the live site this is the creator's own text."
+  },
+  {
+   "id": "demo0000023",
+   "channelId": "UCdemo000000000000000007",
+   "title": "A heron fishing for 20 minutes, no music",
+   "published": "2026-12-15T16:00:12.541Z",
+   "thumb": null,
+   "views": 69450,
+   "short": false,
+   "description": "Sample description. On the live site this is the creator's own text."
+  },
+  {
+   "id": "demo0000026",
+   "channelId": "UCdemo000000000000000008",
+   "title": "Hand-drawing 2,000 frames for one minute",
+   "published": "2026-12-15T09:00:12.541Z",
+   "thumb": null,
+   "views": 76315,
+   "short": false,
+   "description": "Sample description. On the live site this is the creator's own text."
+  },
+  {
+   "id": "demo0000029",
+   "channelId": "UCdemo000000000000000009",
+   "title": "Restoring a 1980s radio I found in a skip",
+   "published": "2026-12-15T02:00:12.541Z",
+   "thumb": null,
+   "views": 83180,
+   "short": false,
+   "description": "Sample description. On the live site this is the creator's own text."
+  },
+  {
+   "id": "demo0000002",
+   "channelId": "UCdemo000000000000000000",
+   "title": "I steam-bent oak in my driveway",
+   "published": "2026-12-15T01:00:12.541Z",
+   "thumb": null,
+   "views": 25514,
+   "short": false,
+   "description": "Sample description. On the live site this is the creator's own text."
+  },
+  {
+   "id": "demo0000032",
+   "channelId": "UCdemo000000000000000010",
+   "title": "Walking the old city wall, start to finish",
+   "published": "2026-12-14T19:00:12.541Z",
+   "thumb": null,
+   "views": 90045,
+   "short": false,
+   "description": "Sample description. On the live site this is the creator's own text."
+  },
+  {
+   "id": "demo0000035",
+   "channelId": "UCdemo000000000000000011",
+   "title": "Drawing strangers on the train",
+   "published": "2026-12-14T12:00:12.541Z",
+   "thumb": null,
+   "views": 6910,
+   "short": false,
+   "description": "Sample description. On the live site this is the creator's own text."
+  },
+  {
+   "id": "demo0000006",
+   "channelId": "UCdemo000000000000000001",
+   "title": "Why my bow hand shakes",
+   "published": "2026-12-14T11:00:12.541Z",
+   "thumb": null,
+   "views": 33752,
+   "short": false,
+   "description": "Sample description. On the live site this is the creator's own text."
+  },
+  {
+   "id": "demo0000009",
+   "channelId": "UCdemo000000000000000002",
+   "title": "Friction, explained with my kitchen table",
+   "published": "2026-12-13T21:00:12.541Z",
+   "thumb": null,
+   "views": 41990,
+   "short": false,
+   "description": "Sample description. On the live site this is the creator's own text."
+  },
+  {
+   "id": "demo0000012",
+   "channelId": "UCdemo000000000000000003",
+   "title": "Sharpening every tool I own",
+   "published": "2026-12-13T07:00:12.541Z",
+   "thumb": null,
+   "views": 50228,
+   "short": false,
+   "description": "Sample description. On the live site this is the creator's own text."
+  },
+  {
+   "id": "demo0000015",
+   "channelId": "UCdemo000000000000000004",
+   "title": "Pointing out Saturn from a city rooftop",
+   "published": "2026-12-12T17:00:12.541Z",
+   "thumb": null,
+   "views": 58466,
+   "short": false,
+   "description": "Sample description. On the live site this is the creator's own text."
+  },
+  {
+   "id": "demo0000018",
+   "channelId": "UCdemo000000000000000005",
+   "title": "My grandmother's dumplings, finally written down",
+   "published": "2026-12-12T03:00:12.541Z",
+   "thumb": null,
+   "views": 66704,
+   "short": false,
+   "description": "Sample description. On the live site this is the creator's own text."
+  },
+  {
+   "id": "demo0000021",
+   "channelId": "UCdemo000000000000000006",
+   "title": "What running in the rain actually feels like",
+   "published": "2026-12-11T13:00:12.541Z",
+   "thumb": null,
+   "views": 74942,
+   "short": false,
+   "description": "Sample description. On the live site this is the creator's own text."
+  },
+  {
+   "id": "demo0000024",
+   "channelId": "UCdemo000000000000000007",
+   "title": "Learning 10 bird calls in a week",
+   "published": "2026-12-10T23:00:12.541Z",
+   "thumb": null,
+   "views": 83180,
+   "short": false,
+   "description": "Sample description. On the live site this is the creator's own text."
+  },
+  {
+   "id": "demo0000027",
+   "channelId": "UCdemo000000000000000008",
+   "title": "My light table setup",
+   "published": "2026-12-10T09:00:12.541Z",
+   "thumb": null,
+   "views": 1418,
+   "short": false,
+   "description": "Sample description. On the live site this is the creator's own text."
+  },
+  {
+   "id": "demo0000003",
+   "channelId": "UCdemo000000000000000000",
+   "title": "The keel is finally on",
+   "published": "2026-12-09T19:00:12.541Z",
+   "thumb": null,
+   "views": 29633,
+   "short": false,
+   "description": "Sample description. On the live site this is the creator's own text."
+  },
+  {
+   "id": "demo0000030",
+   "channelId": "UCdemo000000000000000009",
+   "title": "This amplifier has one bad capacitor",
+   "published": "2026-12-09T19:00:12.541Z",
+   "thumb": null,
+   "views": 9656,
+   "short": false,
+   "description": "Sample description. On the live site this is the creator's own text."
+  },
+  {
+   "id": "demo0000033",
+   "channelId": "UCdemo000000000000000010",
+   "title": "What this street looked like in 1900",
+   "published": "2026-12-09T05:00:12.541Z",
+   "thumb": null,
+   "views": 17894,
+   "short": false,
+   "description": "Sample description. On the live site this is the creator's own text."
+  },
+  {
+   "id": "demo0000007",
+   "channelId": "UCdemo000000000000000001",
+   "title": "Practicing scales for 30 days",
+   "published": "2026-12-08T22:00:12.541Z",
+   "thumb": null,
+   "views": 39244,
+   "short": false,
+   "description": "Sample description. On the live site this is the creator's own text."
+  },
+  {
+   "id": "demo0000036",
+   "channelId": "UCdemo000000000000000011",
+   "title": "My sketchbook from this month",
+   "published": "2026-12-08T15:00:12.541Z",
+   "thumb": null,
+   "views": 26132,
+   "short": false,
+   "description": "Sample description. On the live site this is the creator's own text."
+  },
+  {
+   "id": "demo0000010",
+   "channelId": "UCdemo000000000000000002",
+   "title": "Answering your questions about black holes",
+   "published": "2026-12-08T01:00:12.541Z",
+   "thumb": null,
+   "views": 48855,
+   "short": false,
+   "description": "Sample description. On the live site this is the creator's own text."
+  },
+  {
+   "id": "demo0000013",
+   "channelId": "UCdemo000000000000000003",
+   "title": "Making a stool with no screws",
+   "published": "2026-12-07T04:00:12.541Z",
+   "thumb": null,
+   "views": 58466,
+   "short": false,
+   "description": "Sample description. On the live site this is the creator's own text."
+  },
+  {
+   "id": "demo0000016",
+   "channelId": "UCdemo000000000000000004",
+   "title": "My cheap telescope vs my expensive one",
+   "published": "2026-12-06T07:00:12.541Z",
+   "thumb": null,
+   "views": 68077,
+   "short": false,
+   "description": "Sample description. On the live site this is the creator's own text."
+  },
+  {
+   "id": "demo0000019",
+   "channelId": "UCdemo000000000000000005",
+   "title": "Cooking dinner on a $20 budget",
+   "published": "2026-12-05T10:00:12.541Z",
+   "thumb": null,
+   "views": 77688,
+   "short": false,
+   "description": "Sample description. On the live site this is the creator's own text."
+  },
+  {
+   "id": "demo0000022",
+   "channelId": "UCdemo000000000000000006",
+   "title": "Shoes I wore out this year",
+   "published": "2026-12-04T13:00:12.541Z",
+   "thumb": null,
+   "views": 87299,
+   "short": false,
+   "description": "Sample description. On the live site this is the creator's own text."
+  },
+  {
+   "id": "demo0000025",
+   "channelId": "UCdemo000000000000000007",
+   "title": "Building a feeder that squirrels can't beat",
+   "published": "2026-12-03T16:00:12.541Z",
+   "thumb": null,
+   "views": 6910,
+   "short": false,
+   "description": "Sample description. On the live site this is the creator's own text."
+  },
+  {
+   "id": "demo0000028",
+   "channelId": "UCdemo000000000000000008",
+   "title": "Animating rain is harder than it looks",
+   "published": "2026-12-02T19:00:12.541Z",
+   "thumb": null,
+   "views": 16521,
+   "short": false,
+   "description": "Sample description. On the live site this is the creator's own text."
+  },
+  {
+   "id": "demo0000004",
+   "channelId": "UCdemo000000000000000000",
+   "title": "Fixing my worst mistake so far",
+   "published": "2026-12-01T23:00:12.541Z",
+   "thumb": null,
+   "views": 33752,
+   "short": false,
+   "description": "Sample description. On the live site this is the creator's own text."
+  },
+  {
+   "id": "demo0000031",
+   "channelId": "UCdemo000000000000000009",
+   "title": "Re-wiring a lamp from my grandparents",
+   "published": "2026-12-01T22:00:12.541Z",
+   "thumb": null,
+   "views": 26132,
+   "short": false,
+   "description": "Sample description. On the live site this is the creator's own text."
+  },
+  {
+   "id": "demo0000034",
+   "channelId": "UCdemo000000000000000010",
+   "title": "Reading letters from a forgotten soldier",
+   "published": "2026-12-01T01:00:12.541Z",
+   "thumb": null,
+   "views": 35743,
+   "short": false,
+   "description": "Sample description. On the live site this is the creator's own text."
+  },
+  {
+   "id": "demo0000037",
+   "channelId": "UCdemo000000000000000011",
+   "title": "Ink vs pencil: same scene twice",
+   "published": "2026-11-30T04:00:12.541Z",
+   "thumb": null,
+   "views": 45354,
+   "short": false,
+   "description": "Sample description. On the live site this is the creator's own text."
+  }
+ ]
+}

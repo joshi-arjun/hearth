@@ -1,0 +1,65 @@
+name: "✓ Get verified as a human creator"
+description: Apply for the ✓ Human badge and a place on the human-only front page. Free, always.
+title: "[Verify] "
+labels: ["verification"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for applying. Verification is **free** and reviewed by a person, usually within a week.
+        Read the [verification policy](../blob/main/docs/VERIFICATION_POLICY.md) first. It takes two minutes.
+  - type: input
+    id: channel
+    attributes:
+      label: Your channel URL
+      placeholder: https://www.youtube.com/@yourhandle
+    validations:
+      required: true
+  - type: input
+    id: code
+    attributes:
+      label: Ownership check
+      description: Add the text `hearth-verify` followed by this issue's number (for example `hearth-verify 42`) anywhere in your channel description, then tick the box below. You can remove it once you are approved.
+      placeholder: "Done: hearth-verify <issue number>"
+    validations:
+      required: true
+  - type: dropdown
+    id: categories
+    attributes:
+      label: Categories
+      multiple: true
+      options: [art, books, comedy, diy, education, fashion, film, fitness, food, gaming, history, kids, music, nature, news, science, sports, tech, travel, vlog, other]
+    validations:
+      required: true
+  - type: textarea
+    id: process
+    attributes:
+      label: How do you make your videos?
+      description: Who writes, who presents or narrates, who edits. Plain words are fine.
+    validations:
+      required: true
+  - type: textarea
+    id: proof
+    attributes:
+      label: Show us a human behind it
+      description: Link 2–3 videos or moments where your face, voice, hands or workspace clearly show a person made them. A short behind-the-scenes clip is the fastest way.
+    validations:
+      required: true
+  - type: textarea
+    id: ai
+    attributes:
+      label: Do you use any AI tools?
+      description: Being honest here does not count against you. Noise removal, captions, translation and spell-check are fine. See the policy for what is not.
+    validations:
+      required: true
+  - type: checkboxes
+    id: agree
+    attributes:
+      label: Agreement
+      options:
+        - label: I own this channel and added the ownership code to its description.
+          required: true
+        - label: My videos are written, performed and edited by people, as described in the verification policy.
+          required: true
+        - label: I understand the badge can be removed if this stops being true.
+          required: true

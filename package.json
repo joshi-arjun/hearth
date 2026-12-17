@@ -1,0 +1,18 @@
+{
+  "name": "hearth",
+  "version": "0.1.0",
+  "private": true,
+  "description": "The human front page of YouTube: a browser extension and a site that only show verified human creators.",
+  "type": "module",
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "test:e2e": "node test/e2e/extension.e2e.mjs",
+    "validate": "node scripts/validate-data.mjs",
+    "feed": "node scripts/build-feed.mjs",
+    "demo": "node scripts/make-demo-feed.mjs",
+    "serve": "python3 -m http.server 8080 --directory site",
+    "package": "node scripts/package-extension.mjs"
+  },
+  "engines": { "node": ">=20" },
+  "license": "MIT"
+}

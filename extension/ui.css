@@ -1,0 +1,38 @@
+/* Shared styles for the popup and the options page */
+:root {
+  --ember: #e4572e; --ember-dark: #c8471f; --ink: #1c1917; --muted: #6b625a;
+  --cream: #fff8f0; --card: #ffffff; --line: #efe3d6; --human: #1f7a4d; --ai: #b42318;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --ink: #f5f0e8; --muted: #b3a89c; --cream: #181513; --card: #221e1b; --line: #3a322c; color-scheme: dark; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; font: 14px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: var(--ink); background: var(--cream); }
+button, select, input { font: inherit; color: inherit; }
+.brand { display: flex; align-items: center; gap: 10px; }
+.brand img { width: 28px; height: 28px; }
+.brand b { font-size: 17px; letter-spacing: -.01em; }
+.muted { color: var(--muted); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 14px; }
+.row { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.btn { border: 0; border-radius: 999px; padding: 8px 14px; cursor: pointer; font-weight: 600; color: #fff; background: var(--ember); }
+.btn:hover { background: var(--ember-dark); }
+.btn.ghost { color: var(--ink); background: transparent; border: 1px solid var(--line); }
+.btn.ghost:hover { background: rgba(127,127,127,.1); }
+.btn.small { padding: 5px 10px; font-size: 12.5px; }
+a { color: var(--ember); }
+
+/* toggle switch */
+.switch { position: relative; width: 40px; height: 24px; flex: none; }
+.switch input { position: absolute; opacity: 0; inset: 0; margin: 0; cursor: pointer; z-index: 1; }
+.switch span { position: absolute; inset: 0; border-radius: 999px; background: #cfc5ba; transition: background .15s; }
+.switch span::after { content: ""; position: absolute; top: 3px; left: 3px; width: 18px; height: 18px; border-radius: 50%; background: #fff; box-shadow: 0 1px 2px rgba(0,0,0,.3); transition: transform .15s; }
+.switch input:checked + span { background: var(--ember); }
+.switch input:checked + span::after { transform: translateX(16px); }
+.switch input:focus-visible + span { outline: 2px solid var(--ember); outline-offset: 2px; }
+
+/* segmented control */
+.seg { display: inline-flex; border: 1px solid var(--line); border-radius: 999px; padding: 2px; background: var(--cream); }
+.seg button { border: 0; background: transparent; padding: 4px 10px; border-radius: 999px; cursor: pointer; font-size: 12.5px; font-weight: 600; color: var(--muted); }
+.seg button[aria-pressed="true"] { background: var(--ink); color: var(--cream); }

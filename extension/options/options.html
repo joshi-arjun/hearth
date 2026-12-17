@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Hearth settings</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="../ui.css">
+  <link rel="stylesheet" href="options.css">
+</head>
+<body>
+  <main>
+    <header class="brand"><img src="../icons/icon48.png" alt=""><b id="brand">Hearth</b><span class="muted">· your lists</span></header>
+
+    <section class="grid">
+      <div class="card">
+        <h2>Channels you trust <span class="count" id="trustedCount">0</span></h2>
+        <p class="muted">Always shown, even in human-only mode. Usually your subscriptions.</p>
+        <form class="add" data-list="trusted">
+          <input type="text" placeholder="Paste a channel URL, @handle or name" aria-label="Channel to trust" required>
+          <button class="btn small" type="submit">Trust</button>
+        </form>
+        <input class="filter" type="search" placeholder="Search…" data-filter="trusted" aria-label="Search trusted channels">
+        <ul class="refs" id="trusted"></ul>
+      </div>
+
+      <div class="card">
+        <h2>Channels you flagged <span class="count ai" id="flaggedCount">0</span></h2>
+        <p class="muted">Hidden everywhere on YouTube (or blurred / labeled, if you chose that).</p>
+        <form class="add" data-list="flagged">
+          <input type="text" placeholder="Paste a channel URL, @handle or name" aria-label="Channel to flag" required>
+          <button class="btn small" type="submit">Flag</button>
+        </form>
+        <input class="filter" type="search" placeholder="Search…" data-filter="flagged" aria-label="Search flagged channels">
+        <ul class="refs" id="flagged"></ul>
+        <p class="muted small" id="reportHint"></p>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Community lists</h2>
+      <p class="muted" id="communityStatus">Loading…</p>
+      <form id="sourceForm" class="add">
+        <input type="url" id="listUrl" placeholder="List URL (leave empty for the default)" aria-label="Community list URL">
+        <button class="btn small ghost" type="submit">Save</button>
+        <button class="btn small" type="button" id="refresh">Update now</button>
+      </form>
+    </section>
+
+    <section class="card">
+      <h2>Backup</h2>
+      <p class="muted">Your lists live only in this browser. Export them to move to another computer.</p>
+      <div class="row-left">
+        <button class="btn small ghost" type="button" id="export">Export backup</button>
+        <label class="btn small ghost">Import backup<input type="file" id="import" accept="application/json" hidden></label>
+        <button class="btn small ghost danger" type="button" id="reset">Clear my lists</button>
+      </div>
+      <p class="muted small" id="backupStatus"></p>
+    </section>
+
+    <p class="muted small privacy">Hearth stores everything on your device. It never sends what you watch anywhere. The only network request it makes is downloading the public community lists.</p>
+  </main>
+  <script src="../config.js"></script>
+  <script src="../lib/core.js"></script>
+  <script src="options.js"></script>
+</body>
+</html>

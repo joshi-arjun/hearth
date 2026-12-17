@@ -1,0 +1,21 @@
+name: "↺ Appeal: my channel is listed by mistake"
+description: Ask for a review if your channel is on the AI list, or lost its ✓ Human badge.
+title: "[Appeal] "
+labels: ["appeal"]
+body:
+  - type: markdown
+    attributes:
+      value: Appeals are reviewed first, ahead of everything else. If we got it wrong, we remove the entry and say so publicly in this issue.
+  - type: input
+    id: channel
+    attributes:
+      label: Channel URL
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: What did we get wrong?
+      description: Links that show a person makes your videos help most (behind the scenes, live streams, process clips).
+    validations:
+      required: true

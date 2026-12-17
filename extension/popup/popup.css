@@ -1,0 +1,18 @@
+body { width: 360px; padding: 14px; }
+header { margin-bottom: 12px; }
+.small { font-size: 12.5px; }
+.hero { border-color: transparent; background: linear-gradient(135deg, #fff1e6, #ffe2cf); }
+@media (prefers-color-scheme: dark) { .hero { background: linear-gradient(135deg, #2d221c, #3a2418); } }
+.hero-title { font-weight: 700; font-size: 15px; margin-bottom: 2px; }
+.hero .sub { margin-top: 10px; }
+.warn { margin-top: 10px; padding: 10px; border-radius: 10px; background: rgba(180, 35, 24, .09); font-size: 12.5px; }
+.warn .btn { margin-top: 8px; }
+.stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; margin: 12px 0; text-align: center; }
+.stats div { display: flex; flex-direction: column; padding: 8px 2px; border-radius: 10px; background: var(--card); border: 1px solid var(--line); }
+.stats b { font-size: 17px; font-variant-numeric: tabular-nums; }
+.stats span { font-size: 11px; }
+.list { display: flex; flex-direction: column; gap: 10px; }
+.list label { cursor: pointer; }
+footer { margin-top: 12px; }
+.community { margin: 10px 2px 0; font-size: 11.5px; }
+body.off .hero, body.off .list, body.off .stats { opacity: .45; pointer-events: none; }

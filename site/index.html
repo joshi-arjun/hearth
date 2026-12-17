@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hearth</title>
+  <meta name="claude:search" content="Hearth is a front page for YouTube that only shows videos from creators verified to be real people. Visitors browse a grid of recent uploads, filter by category or search, and play videos in an embedded player. It also explains how creators get verified and offers a browser extension that hides AI-generated channels on YouTube itself.">
+  <meta name="description" content="YouTube, made by people. A front page with only verified human creators. No AI voices, no generated footage, no content farms.">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta property="og:title" content="Hearth: YouTube, made by people">
+  <meta property="og:description" content="Only verified human creators. No AI slop.">
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="top band">
+    <nav class="nav">
+      <a class="logo" href="#watch"><img src="assets/logo.svg" alt="" width="34" height="34">Hearth</a>
+      <div class="links">
+        <a href="#watch">Watch</a>
+        <a href="#creators">Creators</a>
+        <a href="#for-creators">For creators</a>
+        <a class="pill" href="#extension">Get the extension</a>
+      </div>
+    </nav>
+    <div class="hero">
+      <div>
+        <h1>YouTube, made by people.</h1>
+        <p class="lede">Every channel here was checked by a person. No AI voices, no generated footage, no content farms. Just people who made something.</p>
+        <p class="facts"><span id="factCreators">–</span> verified creators · <span id="factWeek">–</span> new videos this week</p>
+      </div>
+      <svg class="fire" viewBox="0 0 320 220" aria-hidden="true">
+        <ellipse cx="160" cy="204" rx="150" ry="14" fill="#7a2210" opacity=".35"/>
+        <g fill="#5a2a14"><rect x="54" y="168" width="212" height="26" rx="13" transform="rotate(-8 160 181)"/><rect x="54" y="168" width="212" height="26" rx="13" transform="rotate(9 160 181)"/></g>
+        <g fill="#7b3b1b" opacity=".9"><circle cx="62" cy="172" r="9"/><circle cx="262" cy="190" r="9"/></g>
+        <path d="M160 20c14 40 70 64 70 118a70 70 0 0 1-140 0c0-30 15-52 32-66 3 22 13 34 27 39-10-36 1-70 11-91z" fill="#ffd9a8"/>
+        <path d="M162 74c10 24 42 40 42 72a44 44 0 0 1-88 0c0-17 9-29 19-37 2 12 8 19 16 22-6-21 3-41 11-57z" fill="#ffb347"/>
+        <path d="M162 120c6 13 22 22 22 38a22 22 0 0 1-44 0c0-9 5-15 10-19 1 6 4 10 8 11-3-11 1-21 4-30z" fill="#fff4e0"/>
+      </svg>
+    </div>
+  </header>
+
+  <main>
+    <section id="watch" class="band feed">
+      <div class="bar">
+        <div class="chips scroll" id="cats" role="tablist" aria-label="Categories"></div>
+        <div class="tools">
+          <div class="seg" role="group" aria-label="Format">
+            <button type="button" id="fmtVideos" data-fmt="videos" aria-pressed="true">Videos</button>
+            <button type="button" id="fmtShorts" data-fmt="shorts" aria-pressed="false">Shorts</button>
+          </div>
+          <input id="q" type="search" placeholder="Search videos or creators" aria-label="Search videos or creators">
+        </div>
+      </div>
+      <p class="sample" id="sampleNote" hidden>Sample data: these creators and videos are made up to show the layout.</p>
+      <div class="grid" id="grid" aria-live="polite"></div>
+      <div class="empty" id="empty" hidden>
+        <h2>The first creators are being verified.</h2>
+        <p>Make something yourself? Be one of the founding creators on the human-only front page.</p>
+        <a class="btn" data-link="apply" href="#for-creators">Apply to be verified</a>
+      </div>
+      <button class="btn ghost more" id="more" type="button" hidden>Show more</button>
+    </section>
+
+    <section id="creators" class="band creators">
+      <h2>Verified creators</h2>
+      <p class="sub">Each one proved two things: they own the channel, and a person makes the videos.</p>
+      <div class="people" id="people"></div>
+    </section>
+
+    <section id="for-creators" class="band dark">
+      <div class="split">
+        <div>
+          <h2>Make it yourself? Get the ✓ Human badge.</h2>
+          <p class="sub">Free, now and later. The badge shows on your videos for everyone using the Hearth extension, and your uploads appear on this front page. Views here are real YouTube views, played in YouTube's own player.</p>
+          <a class="btn" data-link="apply" href="#for-creators">Apply on GitHub</a>
+          <a class="text" data-link="policy" href="#for-creators">Read the verification policy</a>
+        </div>
+        <ol class="steps">
+          <li><b>Apply</b><span>Fill in a short form with your channel link.</span></li>
+          <li><b>Prove it's yours</b><span>Put a one-line code in your channel description for a day.</span></li>
+          <li><b>Show a person makes it</b><span>Link a few moments where your face, voice, hands or workspace are on camera.</span></li>
+          <li><b>Get listed</b><span>A maintainer reviews it, usually within a week, in public.</span></li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="extension" class="band ext">
+      <div class="split">
+        <div>
+          <h2>Human-only mode, on YouTube itself.</h2>
+          <p class="sub">The Hearth extension works inside youtube.com. Turn on human-only mode and your home page, search and recommendations show only channels you subscribe to and verified human creators.</p>
+          <div class="cta">
+            <a class="btn" data-link="chrome" href="#extension">Add to Chrome</a>
+            <a class="btn ghost" data-link="firefox" href="#extension">Add to Firefox</a>
+          </div>
+          <p class="fine">Runs on your device. It never sends what you watch anywhere.</p>
+        </div>
+        <ul class="features">
+          <li><b>Human-only mode</b><span>Only channels you trust and verified humans. Everything else disappears.</span></li>
+          <li><b>✓ Human badges</b><span>See at a glance which creators are verified.</span></li>
+          <li><b>One-click “Not human”</b><span>Flag a slop channel from its thumbnail and never see it again.</span></li>
+          <li><b>Import your subscriptions</b><span>One click trusts every channel you already follow.</span></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="band foot">
+    <div class="logo small"><img src="assets/logo.svg" alt="" width="24" height="24">Hearth</div>
+    <div class="links">
+      <a data-link="policy" href="#for-creators">How verification works</a>
+      <a data-link="report" href="#for-creators">Report an AI channel</a>
+      <a data-link="appeal" href="#for-creators">Appeal a listing</a>
+      <a data-link="repo" href="#watch">Source code</a>
+    </div>
+    <p class="fine">Hearth is independent and not affiliated with YouTube or Google. Videos play in YouTube's own player and count as views for their creators.</p>
+  </footer>
+
+  <div class="modal" id="modal" hidden>
+    <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="mTitle">
+      <button class="close" id="mClose" type="button" aria-label="Close">×</button>
+      <div class="player" id="mPlayer"></div>
+      <div class="minfo">
+        <h3 id="mTitle"></h3>
+        <p class="meta" id="mMeta"></p>
+        <p class="desc" id="mDesc"></p>
+        <a class="btn ghost" id="mYoutube" href="#watch" target="_blank" rel="noopener">Open on YouTube</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

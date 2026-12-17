@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: How verification works
+    url: https://github.com/joshi-arjun/hearth/blob/main/docs/VERIFICATION_POLICY.md
+    about: Read this before applying or reporting.

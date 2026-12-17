@@ -1,0 +1,31 @@
+name: "⚑ Report an AI content farm"
+description: Suggest a channel for the community AI list. Reports need evidence and are checked by a person.
+title: "[Report] "
+labels: ["ai-report"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        The community list is for **channels that are mass-producing AI-generated videos**: AI voice + AI visuals + no human input, often dozens of uploads a day.
+        It is *not* for creators who use AI as a tool, or for content you simply dislike. Read the [policy](../blob/main/docs/VERIFICATION_POLICY.md).
+  - type: input
+    id: channel
+    attributes:
+      label: Channel URL
+      placeholder: https://www.youtube.com/@channel
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence
+      description: Link specific videos and describe what shows they are AI-generated (synthetic voice, generated footage, artifacts, upload volume, YouTube's own "altered or synthetic" label…).
+    validations:
+      required: true
+  - type: checkboxes
+    id: agree
+    attributes:
+      label: Good faith
+      options:
+        - label: I am not reporting a competitor, someone I have a dispute with, or a channel just because I dislike it.
+          required: true

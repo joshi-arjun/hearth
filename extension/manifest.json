@@ -1,0 +1,31 @@
+{
+  "manifest_version": 3,
+  "name": "Hearth: Human-only mode for YouTube",
+  "short_name": "Hearth",
+  "version": "0.1.0",
+  "description": "See only real human creators on YouTube. Hide AI-generated channels, badge verified humans, flag slop in one click.",
+  "icons": { "16": "icons/icon16.png", "32": "icons/icon32.png", "48": "icons/icon48.png", "128": "icons/icon128.png" },
+  "permissions": ["storage", "alarms"],
+  "host_permissions": ["https://www.youtube.com/*", "https://raw.githubusercontent.com/*"],
+  "background": {
+    "service_worker": "background.js",
+    "scripts": ["config.js", "background.js"]
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://www.youtube.com/*"],
+      "js": ["config.js", "lib/core.js", "content.js"],
+      "css": ["content.css"],
+      "run_at": "document_start"
+    }
+  ],
+  "action": {
+    "default_title": "Hearth",
+    "default_popup": "popup/popup.html",
+    "default_icon": { "16": "icons/icon16.png", "32": "icons/icon32.png" }
+  },
+  "options_ui": { "page": "options/options.html", "open_in_tab": true },
+  "browser_specific_settings": {
+    "gecko": { "id": "hearth@joshi-arjun.github.io", "strict_min_version": "121.0" }
+  }
+}
